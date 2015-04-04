@@ -7,6 +7,7 @@ This is our official git repo for our Superstore App. Final version presented la
 - Web SQL database set up (superstore_dbc)
 - Web SQL tables created (items, product, category). Queries are in a separate file found in data/websql-queries.txt called by AJAX
 - Home page search results is a json encoded list from server-side SQL database (Important note: I just moved hosting on March 2015 so server-side SQL database does not exist anymore)
+- Back-end admin control panel was created by Jeff Fung
 - Dedicated Item Page set up
 - Selecting an item and bringing up the map highlights the aisle
 - Tested on iPad 2
