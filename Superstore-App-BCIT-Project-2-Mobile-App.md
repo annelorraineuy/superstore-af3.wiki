@@ -1,6 +1,18 @@
 Hi team (Christina and Jeff),
 
-This is our official git repo for our Superstore App. Currently it's at version 3!
+This is our official git repo for our Superstore App. Final version presented last December 2014.
+
+### ** Final version 4.0**
+- Added featured items to be listed on home page
+- Web SQL database set up (superstore_dbc)
+- Web SQL tables created (items, product, category). Queries are in a separate file found in data/websql-queries.txt called by AJAX
+- Home page search results is a json encoded list from server-side SQL database (Important note: I just moved hosting on March 2015 so server-side SQL database does not exist anymore)
+- Dedicated Item Page set up
+- Selecting an item and bringing up the map highlights the aisle
+- Tested on iPad 2
+- Tested on Samsung Galaxy S3
+- Tested on iPhone 4, iPhone 5 and iPhone 6
+
 
 ### ** Version 3.0**
 - Partially done CSS for iOS and Android (no images yet)
